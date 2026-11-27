@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Split view",
+    "description": "Open up to 4 chats side by side in the main column. Drag a chat from the sidebar onto the left, right, top, or bottom edge, or use \"Open in split right/below\" in the chat menu. Drag dividers to resize, double-click to reset. With one chat, the standard view is used.",
+    "detail": "docs/DETAIL.md"
+  }
+}
