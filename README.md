@@ -18,9 +18,26 @@ Split view for [DeepSeek Harness](https://github.com/deepseek-ai) (DSH). Open up
 
 ## Install
 
-1. Clone this repo.
-2. In DSH, open **Plugins** > **Add plugin** and select the cloned folder.
-3. Reload the window (or restart DSH).
+From GitHub (recommended): open **Plugins** > **Add plugin** in DSH and enter:
+
+```
+github:vec715/dsh-split-view
+```
+
+Or from the command line:
+
+```sh
+dsh plugin add github:vec715/dsh-split-view
+```
+
+To pin a version, add a tag or commit: `github:vec715/dsh-split-view#v1.0.0`.
+
+From a local clone (for development):
+
+1. `git clone https://github.com/vec715/dsh-split-view.git`
+2. In **Plugins** > **Add plugin**, enter the absolute path of the cloned folder.
+
+After installing, reload the window (or restart DSH).
 
 ## How it works
 
